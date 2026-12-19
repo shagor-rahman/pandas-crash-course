@@ -1,0 +1,8 @@
+customer_name,quantity,price
+Alice,2,100
+Bob,3,50
+Charlie,1,200
+Alice,1,150
+David,,80
+Bob,2,40
+Eva,4,25
